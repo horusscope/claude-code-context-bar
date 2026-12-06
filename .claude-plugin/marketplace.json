@@ -1,5 +1,13 @@
 {
   "name": "claude-code-context-bar",
-  "owner": { "name": "horusscope" },
-  "plugins": [{ "name": "context-bar", "source": "./" }]
+  "description": "The context-bar mod for Claude Code: a band above the prompt showing how full the context window is.",
+  "owner": {
+    "name": "horusscope"
+  },
+  "plugins": [
+    {
+      "name": "context-bar",
+      "source": "./"
+    }
+  ]
 }

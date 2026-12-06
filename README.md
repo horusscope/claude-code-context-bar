@@ -25,3 +25,7 @@ claude plugin install context-bar --marketplace horusscope/claude-code-context-b
 ```
 
 In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `horusscope/claude-code-context-bar`, then Add plugin.
+
+## License
+
+GPL-2.0. See [LICENSE](LICENSE).
