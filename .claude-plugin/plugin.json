@@ -1,7 +1,7 @@
 {
   "name": "context-bar",
-  "version": "0.1.0",
-  "description": "A band above the prompt showing how full the context window is, from figures the session already has (no extra requests).",
+  "version": "0.2.0",
+  "description": "A band above the prompt showing how full the context window is, with a red line where auto-compaction runs, per-turn growth and prompt-cache warmth, from figures the session already has (no extra requests).",
   "types": "./types/index.d.ts",
   "license": "GPL-2.0-only",
   "author": {
