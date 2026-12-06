@@ -1,0 +1,5 @@
+{
+  "name": "claude-code-context-bar",
+  "owner": { "name": "horusscope" },
+  "plugins": [{ "name": "context-bar", "source": "./" }]
+}
